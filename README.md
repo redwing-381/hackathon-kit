@@ -10,6 +10,7 @@ hackathon-kit/
 ├── new-project.sh          ← copies template/ into a new project folder and runs git init
 ├── template/               ← becomes your project repo on hackathon day
 │   ├── CLAUDE.md           ← project memory Claude loads automatically
+│   ├── README.md           ← judge-ready README skeleton (checklist, proof, real vs simulated)
 │   ├── .gitignore
 │   ├── .claude/agents/     ← 5 subagents: contracts, backend, frontend, docs, prize-checker
 │   ├── .claude/commands/   ← /sync, /commit-small, /prize-check
@@ -18,7 +19,8 @@ hackathon-kit/
 │   ├── BEFORE_EVENT.md     ← setup you can do now (no project code)
 │   └── SUBMISSION.md       ← final checks before you submit
 └── research/
-    ├── mumbai-sponsors.md  ← sponsors, fit, complexity, stacks, Continuity rules
+    ├── mumbai-sponsors.md  ← sponsors, fit, complexity, Continuity rules, final selection
+    ├── past-winners.md     ← how Hedera, 0G and ENS winners built their projects
     └── surety-process.md   ← how the Surety team built their winning project
 ```
 

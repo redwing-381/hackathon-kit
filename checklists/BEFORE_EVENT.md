@@ -21,7 +21,13 @@ Learning the tools beforehand is allowed. Writing project code is not, on the Fr
 - [ ] Developer accounts and sandbox credentials for each sponsor you're likely to target
 - [ ] Read each sponsor's docs, and run their quickstart in a throwaway folder that you delete afterwards
 - [ ] Note any gotchas you find. They go into `CLAUDE.md` → "Sponsor facts" on day one.
-- [ ] Re-check https://ethglobal.com/events/mumbai/prizes. World, ENS, Arkiv and Whitechain were still "coming soon" as of Oct 22.
+- [ ] Re-check https://ethglobal.com/events/mumbai/prizes. As of Oct 22, only Arkiv and Whitechain were still "coming soon".
+
+## Sponsor check (decides the final pick; see `research/mumbai-sponsors.md`)
+- [ ] **Hedera:** in a throwaway folder, run the Scaffold-HBAR x402 example against testnet through the Blocky402 facilitator and see one payment on HashScan. Then delete the folder.
+- [ ] **0G:** in a throwaway folder, make one 0G Compute call (broker SDK, with `processResponse` verification) and one Storage upload that returns a root hash. Then delete the folder.
+- [ ] If the 0G setup is painful, switch the second partner to **ENS** (ENSv2 on Sepolia) and run its quickstart the same way.
+- [ ] Write what worked into a notes file. On day one it goes into `CLAUDE.md` → "Verified SDK patterns" and "Error → fix log".
 
 ## Team
 - [ ] Roles decided: who is A / B / C

@@ -20,8 +20,8 @@ Researched Oct 21–22, 2026. Prize pages change, so re-check https://ethglobal.
 | 1inch | $7,000 | Published |
 | Definitive | $5,000 | Published |
 | Chainlink | $1,500 | Published |
-| World | $12,500 | **Coming soon** |
-| ENS | $10,000 | **Coming soon** |
+| World | $7,500 | Published Oct 22. **Both tracks are Continuity-only** (World ID Agent Pass, $5k + $2.5k) |
+| ENS | $10,000 | Published Oct 22: **Best Use of ENSv2, $7k, open** (3k/2k/1k/1k; mainnet or Sepolia) + a $3k Continuity-only track |
 | Arkiv | $15,000 | **Coming soon** (first-time ETHGlobal sponsor) |
 | Whitechain | $15,000 | **Coming soon** (first-time ETHGlobal sponsor) |
 
@@ -79,6 +79,8 @@ Roles: 🧠 brain = 0G · 💰 money = Hedera *or* Arc · 🙋 human/identity = 
 3. **Arc + World + Chainlink:** medium complexity, 1 network (Arc testnet). About $6.25k.
 4. **EF + ENS + World:** medium-high complexity, Ethereum Sepolia, the most unknowns. About $8k.
 
+**Update, Oct 22:** World is Continuity-only at Mumbai, so the stacks above that include World don't apply to a From Scratch entry. See "Final selection" below.
+
 **Avoid:** Hedera + Arc (two money layers); Chainlink with Hedera or 0G; Anon-RPC with Hedera or 0G; Chainlink inside an EF CROPS stack.
 
 **Verified compatibility (Oct 22):** Chainlink CRE supports Arc Testnet, Ethereum Sepolia and World Chain, but not Hedera or 0G (docs.chain.link/cre/supported-networks). Anon-RPC is built around Ethereum RPC.
@@ -87,3 +89,21 @@ Roles: 🧠 brain = 0G · 💰 money = Hedera *or* Arc · 🙋 human/identity = 
 - **Yes:** 0G "Keep Building on 0G" (needs a link to the earlier state) and Hedera "Built on Hedera".
 - **No:** Arc, Uniswap, 1inch, EF (CROPS upgrade) and Definitive. World and ENS probably also no, based on past tracks.
 - Solai's **AgentPay** (HackMoney 2026: TypeScript, Yellow state channels, Sepolia) could be a starting point for the "No" sponsors, but only if Continuity was chosen at application.
+
+## Final selection (Oct 22): From Scratch, solo
+
+Two partners, with the third slot left empty on purpose. Past winners placed higher when a sponsor's tech was the core of the product, and two partners is a realistic scope for one person in 36 hours. Evidence is in `past-winners.md`.
+
+| Role | Sponsor | Tracks to target | Why |
+|---|---|---|---|
+| **Primary: money** | **Hedera** ($15k) | x402 "AI Agents That Pay" ($6.5k: 3k/2k/1.5k). A Solidity-free project can also qualify for "No Solidity Allowed" ($2k: 2 × $1k). | Matches your agent and approval-gate work. Two of the three recent agentic-payments winners were solo. Winners used the SDK only (no Solidity), the Blocky402 facilitator and HCS audit logs. An official Scaffold-HBAR x402 template exists. |
+| **Second: AI compute** | **0G** ($15k) | "Build with iAI" ($5k) or "Wildcard" ($2k: 2 × $1k) | 0G Compute can be the agent's model provider, so it's central rather than bolted on. Proof needed: a Compute request id, a Storage root hash, and (for Wildcard) a 0G Chain contract. Caution: Cannes winners were teams, and 0G only pays projects above its quality bar. |
+| **Swap-in if 0G fails your pre-event check** | **ENS** ($10k) | Best Use of ENSv2 ($7k, 4 places) | The identity layer. A solo, ENS-only build took 2nd at Tokyo. But ENSv2 must be central, and the deeper winners wrote ENSv2 contracts (complexity 4 for you). |
+
+**Out:**
+- **World:** Continuity-only.
+- **Arc:** single-winner tracks, and it would be a second money layer next to Hedera.
+- **Chainlink:** doesn't support Hedera or 0G.
+- **EF:** a different stack (Ethereum privacy), and only one EF prize per project.
+
+**Before the event:** run Hedera's x402 quickstart and a 0G Compute call in throwaway folders, then delete them. If 0G's setup is painful, switch the second partner to ENS. Writing no project code before the start keeps you within the From Scratch rules.

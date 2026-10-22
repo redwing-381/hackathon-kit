@@ -26,6 +26,17 @@ Prize requirements we must meet: `docs/PRIZES.md`. Read the relevant PRD section
 - <Sponsor>: <endpoint, network, chain id, required config, gotcha found>
 - SDK and framework versions change fast. Read the current docs, or the installed package's docs in `node_modules/`, before writing code against them.
 
+## Verified SDK patterns (only code you have seen work; copy from here, don't re-derive)
+- <Sponsor / call>: <minimal working snippet or file:line>
+
+## Error → fix log (facts learned the hard way)
+| Error / symptom | Cause | Fix |
+|---|---|---|
+| | | |
+
+## Decided: do not revisit
+- <Decision> (why, in one line)
+
 ## Conventions
 - One PR-sized change per commit; no giant commits (judges check history).
 - Branches: `a/<area>`, `b/<area>`, `c/<area>`; merge to `main` at sync points.

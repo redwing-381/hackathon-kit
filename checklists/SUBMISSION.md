@@ -32,3 +32,4 @@ Aim to submit **1 hour before the deadline**.
 - [ ] **0G:** live demo link, contract addresses, team names plus Telegram and X contacts; video under 3 min
 - [ ] **Definitive:** short demo video posted on Discord and X, tagging @DefinitiveFi
 - [ ] **Chainlink:** CRE simulation output or deployment shown
+- [ ] **ENS:** ENSv2 on mainnet or Sepolia and central to the product; functional demo (no hard-coded values); live demo link; open-source code
