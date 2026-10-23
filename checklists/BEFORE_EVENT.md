@@ -25,8 +25,12 @@ Learning the tools beforehand is allowed. Writing project code is not, on the Fr
 
 ## Sponsor check (decides the final pick; see `research/mumbai-sponsors.md`)
 - [ ] **Hedera:** in a throwaway folder, run the Scaffold-HBAR x402 example against testnet through the Blocky402 facilitator and see one payment on HashScan. Then delete the folder.
-- [ ] **0G:** in a throwaway folder, make one 0G Compute call (broker SDK, with `processResponse` verification) and one Storage upload that returns a root hash. Then delete the folder.
-- [ ] If the 0G setup is painful, switch the second partner to **ENS** (ENSv2 on Sepolia) and run its quickstart the same way.
+- [ ] **World:**
+  - Register an app in the World ID Agent Pass portal (auth.world.org/portal).
+  - In a throwaway folder, complete one verification round trip, validated on a local backend, and see what a cancelled or denied attempt returns.
+  - Also try the IDKit JS example.
+  - Then delete the folder.
+- [ ] Re-check World's tracks on the prizes page. They changed twice between Oct 22 and Oct 24. If World's open tracks disappear, switch the second partner to **0G** or **ENS** and test its quickstart the same way.
 - [ ] Write what worked into a notes file. On day one it goes into `CLAUDE.md` → "Verified SDK patterns" and "Error → fix log".
 
 ## Team

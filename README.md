@@ -20,6 +20,7 @@ hackathon-kit/
 │   └── SUBMISSION.md       ← final checks before you submit
 └── research/
     ├── mumbai-sponsors.md  ← sponsors, fit, complexity, Continuity rules, final selection
+    ├── hedera-world-explained.md ← what Hedera (x402) and World (IDKit, Agent Pass) are, simply
     ├── past-winners.md     ← how Hedera, 0G and ENS winners built their projects
     └── surety-process.md   ← how the Surety team built their winning project
 ```

@@ -20,7 +20,7 @@ Researched Oct 21–22, 2026. Prize pages change, so re-check https://ethglobal.
 | 1inch | $7,000 | Published |
 | Definitive | $5,000 | Published |
 | Chainlink | $1,500 | Published |
-| World | $7,500 | Published Oct 22. **Both tracks are Continuity-only** (World ID Agent Pass, $5k + $2.5k) |
+| World | $12,500 | Changed Oct 24. **Open:** World ID Agent Pass $5k + Best Use of IDKit $2.5k. **Continuity-only:** Agent Pass $2.5k + [Cont] IDKit $2.5k |
 | ENS | $10,000 | Published Oct 22: **Best Use of ENSv2, $7k, open** (3k/2k/1k/1k; mainnet or Sepolia) + a $3k Continuity-only track |
 | Arkiv | $15,000 | **Coming soon** (first-time ETHGlobal sponsor) |
 | Whitechain | $15,000 | **Coming soon** (first-time ETHGlobal sponsor) |
@@ -79,7 +79,7 @@ Roles: 🧠 brain = 0G · 💰 money = Hedera *or* Arc · 🙋 human/identity = 
 3. **Arc + World + Chainlink:** medium complexity, 1 network (Arc testnet). About $6.25k.
 4. **EF + ENS + World:** medium-high complexity, Ethereum Sepolia, the most unknowns. About $8k.
 
-**Update, Oct 22:** World is Continuity-only at Mumbai, so the stacks above that include World don't apply to a From Scratch entry. See "Final selection" below.
+**Update, Oct 24:** World's Agent Pass $5k and IDKit $2.5k tracks are open to From Scratch again, so Stack 2 (Hedera + World) is the final pick. See "Final selection" below.
 
 **Avoid:** Hedera + Arc (two money layers); Chainlink with Hedera or 0G; Anon-RPC with Hedera or 0G; Chainlink inside an EF CROPS stack.
 
@@ -90,20 +90,28 @@ Roles: 🧠 brain = 0G · 💰 money = Hedera *or* Arc · 🙋 human/identity = 
 - **No:** Arc, Uniswap, 1inch, EF (CROPS upgrade) and Definitive. World and ENS probably also no, based on past tracks.
 - Solai's **AgentPay** (HackMoney 2026: TypeScript, Yellow state channels, Sepolia) could be a starting point for the "No" sponsors, but only if Continuity was chosen at application.
 
-## Final selection (Oct 22): From Scratch, solo
+## Final selection (Oct 24): From Scratch, solo → **Hedera + World**
 
-Two partners, with the third slot left empty on purpose. Past winners placed higher when a sponsor's tech was the core of the product, and two partners is a realistic scope for one person in 36 hours. Evidence is in `past-winners.md`.
+On Oct 24, World's page changed again: back to **$12.5k across 4 tracks**, and two of them are now open to From Scratch. It changed twice in two days, so re-check it before the event.
 
-| Role | Sponsor | Tracks to target | Why |
+| Role | Sponsor | Tracks you can enter (From Scratch) | Why |
 |---|---|---|---|
-| **Primary: money** | **Hedera** ($15k) | x402 "AI Agents That Pay" ($6.5k: 3k/2k/1.5k). A Solidity-free project can also qualify for "No Solidity Allowed" ($2k: 2 × $1k). | Matches your agent and approval-gate work. Two of the three recent agentic-payments winners were solo. Winners used the SDK only (no Solidity), the Blocky402 facilitator and HCS audit logs. An official Scaffold-HBAR x402 template exists. |
-| **Second: AI compute** | **0G** ($15k) | "Build with iAI" ($5k) or "Wildcard" ($2k: 2 × $1k) | 0G Compute can be the agent's model provider, so it's central rather than bolted on. Proof needed: a Compute request id, a Storage root hash, and (for Wildcard) a 0G Chain contract. Caution: Cannes winners were teams, and 0G only pays projects above its quality bar. |
-| **Swap-in if 0G fails your pre-event check** | **ENS** ($10k) | Best Use of ENSv2 ($7k, 4 places) | The identity layer. A solo, ENS-only build took 2nd at Tokyo. But ENSv2 must be central, and the deeper winners wrote ENSv2 contracts (complexity 4 for you). |
+| **Primary: money** | **Hedera** ($15k) | x402 "AI Agents That Pay" ($6.5k: 3k/2k/1.5k). A Solidity-free project can also qualify for "No Solidity Allowed" ($2k: 2 × $1k). | Matches your agent work. Two of the three recent agentic-payments winners were solo and SDK-only (Blocky402 facilitator, HCS audit log). An official Scaffold-HBAR x402 template exists. |
+| **Second: human layer** | **World** ($12.5k) | **World ID Agent Pass** ($5k: 2.5k/1.5k/1k) and **Best Use of IDKit** ($2.5k: 2 × $1.25k) | No second blockchain: World results are validated on your backend. Same track shape Surety won at Tokyo. Matches your "human before every write" pattern. |
+
+Still Continuity-only (not for you): World ID Agent Pass $2.5k and "[Cont] Best IDKit Use Case" $2.5k.
+
+**How the two sets of requirements fit together:**
+- **Hedera** requires at least one paid request **with no human approving**.
+- **World** requires a protected action that **needs** a fresh human verification, plus a working denied, expired or cancelled path.
+- Both can hold in one project, but **not on the same action**.
+- Hedera's own extra-points list includes "human-in-the-loop approval above a set amount".
+
+**World's submission asks:** integrate the official Agent Pass; validate results on a secure backend; show the full journey and the failure path; include an integration debrief (time to first success, friction, missing docs, the one improvement with the biggest impact). Use `template/docs/FEEDBACK.md` for the debrief.
+
+**Backups if World changes again:** 0G (AI compute), or ENS (Best Use of ENSv2, $7k, 4 places).
 
 **Out:**
-- **World:** Continuity-only.
-- **Arc:** single-winner tracks, and it would be a second money layer next to Hedera.
-- **Chainlink:** doesn't support Hedera or 0G.
-- **EF:** a different stack (Ethereum privacy), and only one EF prize per project.
-
-**Before the event:** run Hedera's x402 quickstart and a 0G Compute call in throwaway folders, then delete them. If 0G's setup is painful, switch the second partner to ENS. Writing no project code before the start keeps you within the From Scratch rules.
+- **Arc:** a second money layer next to Hedera.
+- **Chainlink:** doesn't support Hedera.
+- **EF:** a different stack.
