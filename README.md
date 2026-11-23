@@ -21,6 +21,7 @@ hackathon-kit/
 └── research/
     ├── mumbai-sponsors.md  ← sponsors, fit, complexity, Continuity rules, final selection
     ├── hedera-world-explained.md ← what Hedera (x402) and World (IDKit, Agent Pass) are, simply
+    ├── hedera-world-2026-analysis.md ← 2026 patterns, all Hedera/World winners, sponsor intent, checked gaps
     ├── past-winners.md     ← how Hedera, 0G and ENS winners built their projects
     └── surety-process.md   ← how the Surety team built their winning project
 ```
