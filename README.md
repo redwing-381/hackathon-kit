@@ -36,7 +36,7 @@ hackathon-kit/
 
 Everything here is plain files, so copy the whole `hackathon-kit/` folder in one of these ways:
 
-- **GitHub (recommended):** push it to a **private** repo, then clone it on the other laptop.
+- **GitHub (recommended):** it lives at `redwing-381/hackathon-kit` (public). Clone it on the other laptop with `gh repo clone redwing-381/hackathon-kit`.
 - AirDrop, a USB drive or Google Drive also work.
 
 **What does not move:** Claude's memory on this Mac and this chat history. `research/` holds what we found, so Claude on the new laptop can catch up by reading it.
@@ -84,7 +84,8 @@ On the **From Scratch** track you must not write project code before hacking sta
 
 ## For teammates
 
-1. **Get access:** ask Solai to add you as a collaborator (the repo is private). Then run `gh repo clone redwing-381/hackathon-kit`.
+1. **Get the repo:** it's public, so anyone can read it: `gh repo clone redwing-381/hackathon-kit`. To **push** changes (for example Mumbai results), ask Solai to add you as a collaborator, or fork the repo and open a pull request.
+   Because it's public, never commit secrets, keys, or anything private about a teammate.
 2. **Catch up with Claude:** open Claude Code in the repo. `CLAUDE.md` loads automatically. Ask: *"Read the research in the order CLAUDE.md gives and summarise it."*
 3. **Adding research** (for example Mumbai results in `research/mumbai-2026/`):
    - Put a "collected on" date and source links at the top of every file.
