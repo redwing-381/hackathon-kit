@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Event** | ETHGlobal Mumbai, Nov 5–7, 2026 (36-hour hackathon) |
+| **Event** | ETHGlobal <event name>, <dates> (<N>-hour hackathon, <in person / async online>) |
 | **Submission deadline** | <day, time IST> (internal target: 1 hour earlier) |
 | **Track** | From Scratch / Extend Open Source / Ship a Feature |
 | **Sponsor tracks** (max 3 partners) | <Sponsor: track> · <Sponsor: track> · <Sponsor: track> |

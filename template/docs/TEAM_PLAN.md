@@ -73,10 +73,11 @@ Leave slack in the schedule: the Surety team ran about 5 hours behind at the dep
 | Step 0 | T0 → T0+1h | | Repo, CLAUDE.md, folders, agents, interfaces pasted in, README skeleton |
 | **S0** | T0+1h | | **Interfaces locked. Everyone starts.** |
 | **S1** | T0+4h | | Go/no-go on the riskiest sponsor integration. Pick fallbacks now. |
-| **S2** | T0+10h | | Everything deployed to testnet; real addresses and ABIs shared |
-| **S3** | T0+18h | | End-to-end flow works on testnet. After this, fix only blockers. |
-| **S4** | T0+24h | | Feature freeze. README draft done. Sleep in shifts (one person always awake). |
-| **S5** | T0+31h | | Rehearse the demo 3 times, record the video, run `/prize-check` |
+<!-- TODO(human): rows S2–S5 for a 72-hour async event (old 36h values: S2 T0+10h deploy, S3 T0+18h end-to-end, S4 T0+24h freeze, S5 T0+31h video). -->
+| **S2** | T0+?h | | Everything deployed to testnet; real addresses and ABIs shared |
+| **S3** | T0+?h | | End-to-end flow works on testnet. After this, fix only blockers. |
+| **S4** | T0+?h | | Feature freeze. README draft done. |
+| **S5** | T0+?h | | Rehearse the demo 3 times, record the video, run `/prize-check` |
 | **Submit** | Deadline − 1h | | Submitted, with a 1-hour buffer |
 
 **If S3 slips:** drop the stretch items in reverse priority order. Everything in the demo script must still work.

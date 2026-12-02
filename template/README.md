@@ -2,7 +2,7 @@
 
 <One line: what it does and for whom.>
 
-**Live demo:** <url> · **Video:** <url> · **Built at:** ETHGlobal Mumbai 2026
+**Live demo:** <url> · **Video:** <url> · **Built at:** ETHGlobal <event name, year>
 
 ## The problem
 <Two or three sentences.>
@@ -35,6 +35,13 @@ How to re-check it yourself: `<command or script judges can run>`
 ## What's real and what's simulated
 - Real:
 - Simulated or mocked:
+
+## How AI was used
+ETHGlobal requires this. Projects built entirely by AI can lose partner-prize and finalist eligibility.
+- Tools: <e.g. Claude Code, model name>
+- What AI wrote or helped with: <files / folders / assets>
+- What humans designed and decided: <architecture, key logic, decisions>
+- Specs, prompts and plans are committed: `CLAUDE.md`, `.claude/`, `docs/`
 
 ## Run it locally
 ```bash

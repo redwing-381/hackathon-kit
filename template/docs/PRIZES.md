@@ -1,6 +1,6 @@
 # Prize requirements → evidence
 
-On day one, copy each targeted track exactly from https://ethglobal.com/events/mumbai/prizes.
+On day one, copy each targeted track exactly from https://ethglobal.com/events/<event-slug>/prizes.
 
 - You can pick at most **3 partners** per project. Several tracks from one partner count as one.
 - Turn every requirement into a demo step, and record the evidence as you build.
