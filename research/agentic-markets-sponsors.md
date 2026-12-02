@@ -46,6 +46,8 @@ The page advertises "$50,000 in prizes". The four partner pools listed add up to
 ### Hedera ($15,000)
 What it is: a fast public network (hashgraph consensus, 10,000+ TPS, ~3 s finality, low fees priced in USD). EVM-compatible, plus SDKs in JS, Java, Python, Rust, Go and Swift. Built-in services usable without contracts: **HTS** (tokens) and **HCS** (a tamper-proof, timestamped message log). See `hedera-world-explained.md` for x402 and the facilitator.
 
+**Hedera's Dec 2 workshop** (setup for the Hedera Skills, Docs MCP, Scaffold HBAR and Harness, plus the judges' answers on revenue, mainnet and novelty): see `agentic-markets-hedera-workshop.md`.
+
 **💰 Most Profitable Agent: $7,000** (1st $4k · 2nd $2k · 3rd $1k). Judged on the agent's books: earning more than it costs.
 - Agent has **its own Hedera account** that both earns and spends: at least one payment received for work done, and at least one of its own inputs paid for.
 - Revenue and cost ledger for the demo period, with transactions viewable on **HashScan**.
