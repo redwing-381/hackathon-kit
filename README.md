@@ -27,7 +27,8 @@ hackathon-kit/
     ├── data/
     │   ├── winners-2026.md  ← all 78 Hedera/World winners: repo, idea, features, team, friction
     │   └── sponsor-intent-2026.md ← raw sponsor-intent notes with every source link
-    ├── mumbai-2026/        ← Mumbai results go here (structure in its README)
+    ├── mumbai-2026/        ← Mumbai results: Hedera and ENS winners so far (structure in its README)
+    ├── agentic-markets-sponsors.md ← ETHGlobal Agentic Markets (Dec 2026): rules, sponsors, prior art
     ├── past-winners.md     ← how Hedera, 0G and ENS winners built their projects
     └── surety-process.md   ← how the Surety team built their winning project
 ```
