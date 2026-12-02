@@ -1,0 +1,29 @@
+# Git hooks for the kit. Install once per clone: `lefthook install`
+pre-commit:
+  parallel: true
+  jobs:
+    - name: secret-scan
+      # Public repo: block staged keys/tokens before they ever reach history.
+      run: gitleaks git --pre-commit --staged --redact --no-banner
+
+    - name: no-project-code
+      # Invariant 1 (From Scratch rule): no project code in the kit.
+      # Only scripts/ may hold code; template/ must stay docs + config.
+      run: |
+        bad=$(git diff --cached --name-only --diff-filter=A | grep -E '\.(sol|ts|tsx|js|jsx|py|rs|go)$' | grep -v '^scripts/' || true)
+        if [ -n "$bad" ]; then echo "Project code is not allowed in the kit:"; echo "$bad"; exit 1; fi
+
+    - name: shell-syntax
+      glob: "*.sh"
+      run: bash -n new-project.sh
+
+pre-push:
+  jobs:
+    - name: new-project-smoke-test
+      # The kit's one real program: prove it still copies the template (dotfiles included) and refuses non-empty targets.
+      run: |
+        tmp=$(mktemp -d) && trap 'rm -rf "$tmp"' EXIT
+        bash new-project.sh "$tmp/p" >/dev/null
+        test -f "$tmp/p/CLAUDE.md" && test -d "$tmp/p/.claude/agents" && test -d "$tmp/p/.git"
+        if bash new-project.sh "$tmp/p" >/dev/null 2>&1; then echo "should refuse non-empty target"; exit 1; fi
+        echo "new-project.sh OK"
