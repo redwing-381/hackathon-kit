@@ -1,12 +1,13 @@
-# Hackathon Kit: ETHGlobal Mumbai
+# Hackathon Kit (ETHGlobal)
 
 A reusable Claude Code setup and a set of blank planning templates. It follows the process the Surety team used to win **World: Best Use of World ID for Agents** at ETHGlobal Tokyo 2026 (see `research/surety-process.md`).
 
-It contains no project code and no project ideas.
+It contains no project code. The research describes existing projects and sponsors; it does not propose new projects. It was built for ETHGlobal Mumbai 2026 and kept for future hackathons.
 
 ```
 hackathon-kit/
 ├── README.md               ← you are here
+├── CLAUDE.md               ← reading order and rules for Claude in this repo
 ├── new-project.sh          ← copies template/ into a new project folder and runs git init
 ├── template/               ← becomes your project repo on hackathon day
 │   ├── CLAUDE.md           ← project memory Claude loads automatically
@@ -22,6 +23,11 @@ hackathon-kit/
     ├── mumbai-sponsors.md  ← sponsors, fit, complexity, Continuity rules, final selection
     ├── hedera-world-explained.md ← what Hedera (x402) and World (IDKit, Agent Pass) are, simply
     ├── hedera-world-2026-analysis.md ← 2026 patterns, all Hedera/World winners, sponsor intent, checked gaps
+    ├── decisions-and-methods.md ← decisions, corrections, and how to collect ETHGlobal data safely
+    ├── data/
+    │   ├── winners-2026.md  ← all 78 Hedera/World winners: repo, idea, features, team, friction
+    │   └── sponsor-intent-2026.md ← raw sponsor-intent notes with every source link
+    ├── mumbai-2026/        ← Mumbai results go here (structure in its README)
     ├── past-winners.md     ← how Hedera, 0G and ENS winners built their projects
     └── surety-process.md   ← how the Surety team built their winning project
 ```
@@ -75,3 +81,13 @@ The builder agents use `model: sonnet` for speed. Change the `model:` line in an
 ## Rule check
 
 On the **From Scratch** track you must not write project code before hacking starts. ETHGlobal's FAQ does say you can learn the tools beforehand. This kit is generic tooling with blank templates, so keep it that way and write project code only after the start.
+
+## For teammates
+
+1. **Get access:** ask Solai to add you as a collaborator (the repo is private). Then run `gh repo clone redwing-381/hackathon-kit`.
+2. **Catch up with Claude:** open Claude Code in the repo. `CLAUDE.md` loads automatically. Ask: *"Read the research in the order CLAUDE.md gives and summarise it."*
+3. **Adding research** (for example Mumbai results in `research/mumbai-2026/`):
+   - Put a "collected on" date and source links at the top of every file.
+   - Follow the polite collection methods in `research/decisions-and-methods.md`.
+   - Commit small, descriptive changes.
+4. **Know what you're reading:** everything in `research/` is a dated snapshot, not live data. Re-check prize pages and SDK docs before you rely on them.
