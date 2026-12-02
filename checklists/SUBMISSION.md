@@ -17,19 +17,23 @@ Aim to submit **1 hour before the deadline**.
 
 ## Demo
 - [ ] Live demo link works in a private window
-- [ ] Video within the shortest limit among your tracks (some say ≤3 min, some ≤5 min)
+- [ ] Video is **2–4 minutes and at least 720p** (ETHGlobal rejects uploads outside this), and also within the shortest limit among your tracks
+- [ ] Video uses your own voice: no speed-up, no phone recording, no AI voiceover, no music-plus-captions instead of talking
 - [ ] The video shows each prize requirement, including the failure path if a track asks for one
+
+## AI attribution (ETHGlobal rule)
+- [ ] README "How AI was used" section filled in: tools, which files/code AI helped with, what humans decided
+- [ ] Spec files, prompts and plans are committed (`CLAUDE.md`, `.claude/`, `docs/`). Don't delete them before submitting.
 
 ## Every targeted track
 - [ ] `/prize-check` shows every requirement in `docs/PRIZES.md` as met, with evidence
 - [ ] Up to 3 partners chosen in the submission form, each with how you integrated them and feedback
 
-## Sponsor-specific asks seen on the Mumbai prize page (re-check on the day)
-- [ ] **Uniswap:** `FEEDBACK.md` in the repo, plus the Uniswap Developer Feedback Form with a link to it
-- [ ] **Arc:** Arc Studio project URL; Studio shown in the demo; architecture diagram; say which bounty you're submitting for
-- [ ] **Hedera:** Hedera transaction ID in the README; a video of 5 min or less linking to HashScan; contracts verified on HashScan where applicable
-- [ ] **Ethereum Foundation:** a "CROPS" section in the README; a free/open-source license; video of 3 min or less; no trackers or analytics
-- [ ] **0G:** live demo link, contract addresses, team names plus Telegram and X contacts; video under 3 min
-- [ ] **Definitive:** short demo video posted on Discord and X, tagging @DefinitiveFi
-- [ ] **Chainlink:** CRE simulation output or deployment shown
-- [ ] **ENS:** ENSv2 on mainnet or Sepolia and central to the product; functional demo (no hard-coded values); live demo link; open-source code
+## Sponsor-specific asks: Agentic Markets (Dec 3–6, 2026; prize page read Dec 1, re-check on the day)
+Details: `research/agentic-markets-sponsors.md`. Mumbai's list is in git history if you need it.
+- [ ] **Hedera, Most Profitable Agent:** agent has its own Hedera account; at least 1 payment received for work and at least 1 input paid for; revenue from counterparties other than the builder; revenue/cost ledger with HashScan links; README covers setup, architecture and the economic model; video shows earning and spending
+- [ ] **Hedera, Smartest DeFi Agent:** agent decides and executes at least 1 DeFi action on Hedera testnet or mainnet; README explains **how the agent decides**; video shows a decision and the action
+- [ ] **Hedera (both):** public repo; video ≤5 min (2–4 min satisfies both)
+- [ ] **ENS:** agent names registered on Sepolia or mainnet and resolving; ENS clearly improves identity or discoverability; no hard-coded values; **working live demo link** (a video alone fails)
+- [ ] **Tachi:** contract deployed with Tachi on Bitcoin Signet; working end-to-end flow
+- [ ] **Uniswap:** tracks were "coming soon" on Dec 1. Copy their asks here once published. At Mumbai they asked for `FEEDBACK.md` plus their feedback form.

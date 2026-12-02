@@ -3,7 +3,8 @@
 Learning the tools beforehand is allowed. Writing project code is not, on the From Scratch track.
 
 ## Application
-- [ ] Check which track your application says: From Scratch, or a Continuity path (Extend Open Source / Ship a Feature). Continuity-only prizes need Continuity chosen at application time. Applications close Oct 23. To change your track, contact ETHGlobal before then.
+- [ ] Check which track your application says: From Scratch, or a Continuity path (Extend Open Source / Ship a Feature). Continuity-only prizes (e.g. Hedera "Built on Hedera") need Continuity chosen at application time.
+- [ ] ETH stake shows as paid on the Hacker Dashboard. Applying alone doesn't confirm your spot.
 
 ## Hackathon laptop
 - [ ] Claude Code installed and signed in
@@ -21,16 +22,15 @@ Learning the tools beforehand is allowed. Writing project code is not, on the Fr
 - [ ] Developer accounts and sandbox credentials for each sponsor you're likely to target
 - [ ] Read each sponsor's docs, and run their quickstart in a throwaway folder that you delete afterwards
 - [ ] Note any gotchas you find. They go into `CLAUDE.md` → "Sponsor facts" on day one.
-- [ ] Re-check https://ethglobal.com/events/mumbai/prizes. As of Oct 22, only Arkiv and Whitechain were still "coming soon".
+- [ ] Re-check https://ethglobal.com/events/agenticmarkets/prizes. As of Dec 1, Uniswap's $5k tracks were still "coming soon".
 
-## Sponsor check (decides the final pick; see `research/mumbai-sponsors.md`)
-- [ ] **Hedera:** in a throwaway folder, run the Scaffold-HBAR x402 example against testnet through the Blocky402 facilitator and see one payment on HashScan. Then delete the folder.
-- [ ] **World:**
-  - Register an app in the World ID Agent Pass portal (auth.world.org/portal).
-  - In a throwaway folder, complete one verification round trip, validated on a local backend, and see what a cancelled or denied attempt returns.
-  - Also try the IDKit JS example.
-  - Then delete the folder.
-- [ ] Re-check World's tracks on the prizes page. They changed twice between Oct 22 and Oct 24. If World's open tracks disappear, switch the second partner to **0G** or **ENS** and test its quickstart the same way.
+## Sponsor check for Agentic Markets (see `research/agentic-markets-sponsors.md`)
+Practise only in throwaway folders, and delete them afterwards. Anything project-specific you make before the start can't be used on From Scratch.
+- [ ] **Hedera:** set up the workshop tools (Hedera Skills, Docs MCP, Scaffold HBAR, Harness) using the checked commands in `research/agentic-markets-hedera-workshop.md`. Run one x402 payment on testnet through the Blocky402 facilitator and see it on HashScan.
+- [ ] **ENS:** read the ENSv2 docs and ENSIP-25/26. Practise registering and resolving a throwaway name on Sepolia. Register the project's real agent names only after hacking starts.
+- [ ] **Tachi:** read https://docs.tachibtc.com/evm, get Bitcoin Signet test funds, and deploy their example contract.
+- [ ] **Uniswap:** nothing to test until tracks are published. Re-check at the opening ceremony.
+- [ ] Pick at most 3 partners; tracks from the same partner count as one.
 - [ ] Write what worked into a notes file. On day one it goes into `CLAUDE.md` → "Verified SDK patterns" and "Error → fix log".
 
 ## Team
