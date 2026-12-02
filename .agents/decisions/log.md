@@ -6,7 +6,7 @@ Hackathon and sponsor decisions (which sponsors, solo vs team, corrections) live
 ## Migration Index
 | date | change |
 |---|---|
-| 2026-12-02 | Added `.agents/` second brain, `scripts/second_brain_close.py`, `Makefile` target, `lefthook.yml`, `.claude/commands/second-brain-close.md` (branch `kit/agentic-markets-update`, for Solai's review) |
+| 2026-12-02 | Added `.agents/` second brain, `scripts/second_brain_close.py`, `Makefile` target, `lefthook.yml`, `.claude/commands/second-brain-close.md` (merged to `main` 2026-12-02) |
 | 2026-12-02 | Template made event-neutral ("Mumbai"/"36-hour" → fill-in blanks), README gains "How AI was used"; checklists retargeted to Agentic Markets |
 
 ## Decisions
