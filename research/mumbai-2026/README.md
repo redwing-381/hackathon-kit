@@ -1,6 +1,6 @@
 # ETHGlobal Mumbai 2026 (Nov 5–7): results and notes
 
-This folder is for what happened at Mumbai. Before the event, the plan was From Scratch + solo with **Hedera + World** (see `../mumbai-sponsors.md` → "Final selection"). Nothing here has been collected yet.
+This folder is for what happened at Mumbai. Before the event, the plan was From Scratch + solo with **Hedera + World** (see `../mumbai-sponsors.md` → "Final selection"). Collected so far (Dec 2, 2026): **Hedera and ENS winners**. See [`winners-hedera-ens.md`](winners-hedera-ens.md) for the list and key takeaways, with per-project detail in [`hedera-winners-analysis.md`](hedera-winners-analysis.md) and [`ens-winners-analysis.md`](ens-winners-analysis.md). Other sponsors, our own project and lessons are still to do.
 
 Put a "collected on <date>" line and source links at the top of every file you add.
 
