@@ -17,9 +17,9 @@
 |---|---|
 | `new-project.sh` | Copies `template/` into a new folder and runs `git init` |
 | `template/CLAUDE.md` | Becomes the NEW project's memory (separate from this repo's `CLAUDE.md`) |
-| `template/.claude/agents/` | contracts-builder, backend-builder, frontend-builder, docs-writer, prize-checker |
-| `template/.claude/commands/` | `sync.md`, `commit-small.md`, `prize-check.md` |
-| `template/docs/` | PRD, TEAM_PLAN, PRIZES, FEEDBACK, PROGRESS templates |
-| `checklists/` | `BEFORE_EVENT.md`, `SUBMISSION.md` |
+| `template/.claude/agents/` | contracts-builder, backend-builder, frontend-builder, docs-writer, prize-checker, ui-reviewer, judge |
+| `template/.claude/commands/` | `sync`, `commit-small`, `prize-check`, `research-plan`, `judge-panel`, `plan-review`, `spike`, `eval-round`, `verify-live`, `log`, `plain-english` |
+| `template/docs/` | PRD, PLAN, TEAM_PLAN, PRIZES, EVAL, DESIGN, PARALLEL_AGENTS, FEEDBACK, PROGRESS templates |
+| `checklists/` | `BEFORE_EVENT.md`, `SUBMISSION.md`, `DEMO_AND_FINALE.md` |
 | `research/` | Sponsor, winner and process research (reading order in `CLAUDE.md`) |
 | `research/mumbai-2026/` | Mumbai results; Hedera + ENS winners collected so far |

@@ -12,6 +12,7 @@
 ## template/.claude/agents
 - Builder agents use `model: sonnet` for speed. Change the `model:` line per agent file to switch.
 - `prize-checker` is read-only by design: it only accepts evidence that exists in the repo. Don't give it write tools.
+- `judge` is read-only too, and `/judge-panel` and `/plan-review` always start a fresh one, so the agent that wrote a plan never reviews it. It reads prize wording from `docs/PRIZES.md`, because ethglobal.com blocks automated fetches.
 
 ## research/
 - Hackathon/sponsor decisions live in `research/decisions-and-methods.md`, NOT in `.agents/decisions/log.md`. See [[decisions/log]].

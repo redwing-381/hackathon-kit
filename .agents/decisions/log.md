@@ -8,6 +8,8 @@ Hackathon and sponsor decisions (which sponsors, solo vs team, corrections) live
 |---|---|
 | 2026-12-02 | Added `.agents/` second brain, `scripts/second_brain_close.py`, `Makefile` target, `lefthook.yml`, `.claude/commands/second-brain-close.md` (merged to `main` 2026-12-02) |
 | 2026-12-02 | Template made event-neutral ("Mumbai"/"36-hour" → fill-in blanks), README gains "How AI was used"; checklists retargeted to Agentic Markets |
+| 2026-12-14 | Living Textbook practices: PLAN, EVAL, DESIGN, PARALLEL_AGENTS docs; `/research-plan`, `/spike`, `/eval-round`, `/log`, `/plain-english`; `ui-reviewer`; `checklists/DEMO_AND_FINALE.md` (see `research/living-textbook-process.md`) |
+| 2026-12-14 | onchAIn practices: `judge` agent, `/judge-panel`, `/plan-review`, `/verify-live`; money items in PLAN; on-chain limits and "authors never approve their own work" in `template/CLAUDE.md`; "Verify it yourself" in the template README (see `research/onchain-process.md`) |
 
 ## Decisions
 | date | decision | why | rejected |
