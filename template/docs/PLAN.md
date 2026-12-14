@@ -1,9 +1,20 @@
 # <Project name>: Technical plan
 
 Status: **draft** (<date>). Approved by <name> at <date, time>: ☐
+Judge panel (`/judge-panel`): ☐ run on <date>, disqualifiers fixed ☐ · Plan review (`/plan-review`): ☐ PASS at commit <sha>
 
 Claude writes this file after researching the open questions at the end of `docs/PRD.md`. Nothing gets built until someone on the team approves it. When the plan changes, update the status line and say what changed and why.
 Companion docs: `docs/PRD.md` (what to build and how good it must be), `docs/PROGRESS.md` (what was built and measured).
+
+## Money items (never cut)
+
+The 3–4 deliverables the targeted prizes depend on. `/judge-panel` proposes them and the team agrees. Build and protect these before any stretch work; `/sync` never cuts them.
+
+| # | Money item | Prize it decides | Fallback if it breaks | Status |
+|---|---|---|---|---|
+| 1 | | | | ☐ |
+| 2 | | | | ☐ |
+| 3 | | | | ☐ |
 
 ## 0. Rules check (verified on the official pages on <date>)
 

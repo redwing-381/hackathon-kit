@@ -30,7 +30,15 @@ One table per track, copied line by line from the prize text. Include anything n
 |---|---|---|
 | <contract / topic / payment> | <testnet> | <explorer link> |
 
-How to re-check it yourself: `<command or script judges can run>`
+## Verify it yourself (<N> steps)
+For human and AI judges: don't take this README's word for it. Each step is one read-only call or one link, and says what you should see.
+
+1. <What to check>: `<read-only call, or explorer link>` → you should see <expected value>.
+2. <The failure path>: <link to the transaction that was refused> → status failed, because <reason>.
+3. <The sponsor action>: <link> → <expected value>.
+
+If every step holds, <the claim, in one sentence> holds.
+<!-- Keep it to 3–6 steps. Before submitting, run `/verify-live` so every step here was re-checked within the last hour. -->
 
 ## What's real and what's simulated
 - Real:

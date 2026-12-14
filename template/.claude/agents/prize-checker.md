@@ -11,3 +11,5 @@ Review the project the way a sponsor judge would. Do not edit any files.
 2. For each requirement, find the evidence in the repo that satisfies it: code, a test, a deployed address, a transaction hash, a README section or a demo step. Use Bash only to read, for example `git log`, `ls`, or running the test suite.
 3. Report one table per track with these columns: requirement, status (met / partly / missing), evidence (file:line or link), and what's needed to close the gap.
 4. Flag anything the README claims that the code doesn't support.
+5. Check the money items in docs/PLAN.md first. A missing or broken money item is the top finding.
+6. For on-chain evidence, use the newest report in docs/checks/ from `/verify-live`. If there is none, or it's older than the last deployment, mark that evidence "not re-checked" rather than met.

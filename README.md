@@ -1,6 +1,6 @@
 # Hackathon Kit (ETHGlobal)
 
-A reusable Claude Code setup and a set of blank planning templates. It follows the process the Surety team used to win **World: Best Use of World ID for Agents** at ETHGlobal Tokyo 2026 (see `research/surety-process.md`). It also borrows from Living Textbook, a Google Cloud AI Builder Cup 2026 finalist built by one person with Claude Code (see `research/living-textbook-process.md`): research-first planning, day-0 spikes, measured evaluation rounds, parallel agents under a written contract, and judge-facing material.
+A reusable Claude Code setup and a set of blank planning templates. It follows the process the Surety team used to win **World: Best Use of World ID for Agents** at ETHGlobal Tokyo 2026 (see `research/surety-process.md`). It also borrows from Living Textbook, a Google Cloud AI Builder Cup 2026 finalist built by one person with Claude Code (see `research/living-textbook-process.md`): research-first planning, day-0 spikes, measured evaluation rounds, parallel agents under a written contract, and judge-facing material. From onchAIn, an Agentic Markets 2026 project (see `research/onchain-process.md`), it takes AI judges before design, a plan review that can fail, builders who never approve their own work, written limits for agents that sign transactions, and hourly live re-checks near the deadline.
 
 It contains no project code. The research describes existing projects and sponsors; it does not propose new projects. It was built for ETHGlobal Mumbai 2026 and kept for future hackathons.
 
@@ -11,10 +11,10 @@ hackathon-kit/
 ├── new-project.sh          ← copies template/ into a new project folder and runs git init
 ├── template/               ← becomes your project repo on hackathon day
 │   ├── CLAUDE.md           ← project memory Claude loads automatically
-│   ├── README.md           ← judge-ready README skeleton (checklist, proof, real vs simulated)
+│   ├── README.md           ← judge-ready README skeleton (checklist, proof, verify-it-yourself steps, real vs simulated)
 │   ├── .gitignore
-│   ├── .claude/agents/     ← 6 subagents: contracts, backend, frontend, docs, prize-checker, ui-reviewer
-│   ├── .claude/commands/   ← /sync, /commit-small, /prize-check, /research-plan, /spike, /eval-round, /log, /plain-english
+│   ├── .claude/agents/     ← 7 subagents: contracts, backend, frontend, docs, prize-checker, ui-reviewer, judge
+│   ├── .claude/commands/   ← /sync, /commit-small, /prize-check, /research-plan, /judge-panel, /plan-review, /spike, /eval-round, /verify-live, /log, /plain-english
 │   └── docs/               ← PRD, PLAN, TEAM_PLAN, PRIZES, EVAL, DESIGN, PARALLEL_AGENTS, FEEDBACK, PROGRESS templates
 ├── checklists/
 │   ├── BEFORE_EVENT.md     ← setup you can do now (no project code)
@@ -33,6 +33,7 @@ hackathon-kit/
     ├── agentic-markets-hedera-workshop.md ← Hedera's Dec 2 workshop: tool setup and what the judges expect
     ├── past-winners.md     ← how Hedera, 0G and ENS winners built their projects
     ├── surety-process.md   ← how the Surety team built their winning project
+    ├── onchain-process.md  ← how onchAIn (Agentic Markets) was built: judge panel, review gates, model roles
     ├── living-textbook-process.md  ← how an AI Builder Cup finalist was built, solo with Claude Code
     └── living-textbook-patterns.md ← its reusable code patterns, with pinned links (study, don't paste)
 ```
@@ -62,10 +63,15 @@ Everything here is plain files, so copy the whole `hackathon-kit/` folder in one
    If you get "permission denied" after copying the kit over, run `bash new-project.sh ~/code/my-project` instead.
 2. Open Claude Code in the new folder. `CLAUDE.md` loads automatically, and the subagents and commands in `.claude/` are picked up without extra setup.
 3. Fill in, as a team:
-   - `docs/PRD.md`: what you're building, why, how good it must be (targets), and the open questions for Claude. Then run `/research-plan`: Claude checks the rules, researches and measures, writes `docs/PLAN.md`, and waits for your go-ahead.
+   - `docs/PRD.md`: what you're building, why, how good it must be (targets), and the open questions for Claude.
+   - `docs/PRIZES.md`: each targeted track's requirements, copied exactly from the prizes page.
+   - Then, in this order:
+     1. `/judge-panel`: three independent AI judges look for disqualifiers and traps, and propose the money items.
+     2. `/research-plan`: Claude checks the rules, researches and measures, and writes `docs/PLAN.md`.
+     3. `/plan-review`: a fresh AI judge passes or fails the plan.
+     4. A person approves the plan.
    - `docs/TEAM_PLAN.md`: who owns what, the locked interfaces, sync-point times and the demo script
-   - `docs/PRIZES.md`: each targeted track's requirements, copied exactly from the prizes page
-   - `CLAUDE.md`: stack, ownership, non-negotiable rules, sponsor gotchas
+   - `CLAUDE.md`: stack, ownership, non-negotiable rules, sponsor gotchas, and the on-chain limits if any agent will sign transactions
    - `docs/DESIGN.md`: the design language, before anyone builds UI
 4. Run `/spike` on the riskiest assumption in `docs/PLAN.md` before building around it.
 5. Delete the agent files, docs and folders you won't use (`EVAL.md` and `PARALLEL_AGENTS.md` are optional).
@@ -92,8 +98,12 @@ Everything here is plain files, so copy the whole `hackathon-kit/` folder in one
 | `/eval-round` | Runs the evaluation, compares with the last round, and records root causes |
 | `/log` | Adds a dated entry to `docs/PROGRESS.md` with measured facts only |
 | `/plain-english` | Rewrites user-facing text (screens, docs, model wording) in plain English |
+| `judge` | Read-only adversarial judge. Checks an idea or plan against the pasted prize text, re-checks the facts it rests on, returns PASS or FAIL |
+| `/judge-panel` | Three `judge` agents with different lenses (sponsor, disqualifications, finalist) review the idea before the plan is approved; findings two agree on come first |
+| `/plan-review` | A fresh `judge` reviews `docs/PLAN.md` at a named commit and can fail it. Re-run after any material change |
+| `/verify-live` | Read-only re-check of every address, transaction, name and link the README claims, plus spend against caps. Saves a report in `docs/checks/`. Near the deadline: `/loop 60m /verify-live` |
 
-The builder agents use `model: sonnet` for speed. Change the `model:` line in any agent file if you want a different model.
+The builder agents use `model: sonnet` for speed. Change the `model:` line in any agent file if you want a different model. For a stronger review, set the `judge` agent to a different model from the one doing the building.
 
 ## Rule check
 

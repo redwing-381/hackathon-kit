@@ -41,6 +41,8 @@ Ceiling for the round: <amount>. Every paid call (AI models, cloud APIs) is writ
 
 Check your total before each batch of calls. Stop and report when you reach 80% of your cap.
 
+Agents that sign transactions also follow "On-chain limits" in `CLAUDE.md`: allowed networks, caps, what needs asking first, and what only people do.
+
 ## 6. Working rules
 
 - Work in your own git worktree and install dependencies there first.
@@ -62,4 +64,4 @@ Your report is all the lead sees. Say:
 - numbers you measured (time, cost, sizes)
 - what should happen next
 
-Do not claim something works unless you ran it.
+Do not claim something works unless you ran it. The lead has a fresh agent review your branch before it merges; you don't approve your own work.

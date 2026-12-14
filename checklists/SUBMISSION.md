@@ -14,6 +14,8 @@ Aim to submit **1 hour before the deadline**.
 - [ ] Deployed contract addresses and real transaction links
 - [ ] Setup steps that work from a fresh clone
 - [ ] Clear statement of what is real and what is mocked or simulated
+- [ ] A "Verify it yourself" section: 3–6 read-only steps a human or AI judge can follow, each with the value they should see
+- [ ] `/verify-live` ran within the last hour with no mismatches (report in `docs/checks/`)
 
 ## Demo
 - [ ] Live demo link works in a private window
@@ -30,6 +32,8 @@ Aim to submit **1 hour before the deadline**.
 
 ## Every targeted track
 - [ ] `/prize-check` shows every requirement in `docs/PRIZES.md` as met, with evidence
+- [ ] Every money item in `docs/PLAN.md` works live and appears in the video
+- [ ] Every "Traps and disqualifiers" line in `docs/PRIZES.md` is checked off
 - [ ] Up to 3 partners chosen in the submission form, each with how you integrated them and feedback
 
 ## Sponsor-specific asks: Agentic Markets (Dec 3–6, 2026; prize page read Dec 1, re-check on the day)

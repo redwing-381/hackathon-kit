@@ -6,5 +6,7 @@ One entry per work session, newest first. Use it to bring Claude, or a teammate,
 ### Done
 ### Verified facts worth remembering
 <Real addresses, endpoint behaviour, gotchas: anything a future session would otherwise rediscover.>
+### Reviews (verdict, reviewer, commit covered)
+### On-chain transactions (network, hash, purpose, cost)
 ### Not done yet
 ### Commits
