@@ -1,6 +1,6 @@
 # Hackathon Kit (ETHGlobal)
 
-A reusable Claude Code setup and a set of blank planning templates. It follows the process the Surety team used to win **World: Best Use of World ID for Agents** at ETHGlobal Tokyo 2026 (see `research/surety-process.md`).
+A reusable Claude Code setup and a set of blank planning templates. It follows the process the Surety team used to win **World: Best Use of World ID for Agents** at ETHGlobal Tokyo 2026 (see `research/surety-process.md`). It also borrows from Living Textbook, a Google Cloud AI Builder Cup 2026 finalist built by one person with Claude Code (see `research/living-textbook-process.md`): research-first planning, day-0 spikes, measured evaluation rounds, parallel agents under a written contract, and judge-facing material.
 
 It contains no project code. The research describes existing projects and sponsors; it does not propose new projects. It was built for ETHGlobal Mumbai 2026 and kept for future hackathons.
 
@@ -13,12 +13,13 @@ hackathon-kit/
 │   ├── CLAUDE.md           ← project memory Claude loads automatically
 │   ├── README.md           ← judge-ready README skeleton (checklist, proof, real vs simulated)
 │   ├── .gitignore
-│   ├── .claude/agents/     ← 5 subagents: contracts, backend, frontend, docs, prize-checker
-│   ├── .claude/commands/   ← /sync, /commit-small, /prize-check
-│   └── docs/               ← PRD, TEAM_PLAN, PRIZES, FEEDBACK, PROGRESS templates
+│   ├── .claude/agents/     ← 6 subagents: contracts, backend, frontend, docs, prize-checker, ui-reviewer
+│   ├── .claude/commands/   ← /sync, /commit-small, /prize-check, /research-plan, /spike, /eval-round, /log, /plain-english
+│   └── docs/               ← PRD, PLAN, TEAM_PLAN, PRIZES, EVAL, DESIGN, PARALLEL_AGENTS, FEEDBACK, PROGRESS templates
 ├── checklists/
 │   ├── BEFORE_EVENT.md     ← setup you can do now (no project code)
-│   └── SUBMISSION.md       ← final checks before you submit
+│   ├── SUBMISSION.md       ← final checks before you submit
+│   └── DEMO_AND_FINALE.md  ← demo video, deck, in-person finale and trust checks
 └── research/
     ├── mumbai-sponsors.md  ← sponsors, fit, complexity, Continuity rules, final selection
     ├── hedera-world-explained.md ← what Hedera (x402) and World (IDKit, Agent Pass) are, simply
@@ -31,7 +32,9 @@ hackathon-kit/
     ├── agentic-markets-sponsors.md ← ETHGlobal Agentic Markets (Dec 2026): rules, sponsors, prior art
     ├── agentic-markets-hedera-workshop.md ← Hedera's Dec 2 workshop: tool setup and what the judges expect
     ├── past-winners.md     ← how Hedera, 0G and ENS winners built their projects
-    └── surety-process.md   ← how the Surety team built their winning project
+    ├── surety-process.md   ← how the Surety team built their winning project
+    ├── living-textbook-process.md  ← how an AI Builder Cup finalist was built, solo with Claude Code
+    └── living-textbook-patterns.md ← its reusable code patterns, with pinned links (study, don't paste)
 ```
 
 ## Moving it to the hackathon laptop
@@ -59,12 +62,14 @@ Everything here is plain files, so copy the whole `hackathon-kit/` folder in one
    If you get "permission denied" after copying the kit over, run `bash new-project.sh ~/code/my-project` instead.
 2. Open Claude Code in the new folder. `CLAUDE.md` loads automatically, and the subagents and commands in `.claude/` are picked up without extra setup.
 3. Fill in, as a team:
-   - `docs/PRD.md`: what you're building and why
+   - `docs/PRD.md`: what you're building, why, how good it must be (targets), and the open questions for Claude. Then run `/research-plan`: Claude checks the rules, researches and measures, writes `docs/PLAN.md`, and waits for your go-ahead.
    - `docs/TEAM_PLAN.md`: who owns what, the locked interfaces, sync-point times and the demo script
    - `docs/PRIZES.md`: each targeted track's requirements, copied exactly from the prizes page
    - `CLAUDE.md`: stack, ownership, non-negotiable rules, sponsor gotchas
-4. Delete the agent files and folders you won't use.
-5. Make the first commit, push, lock the interfaces, and start building.
+   - `docs/DESIGN.md`: the design language, before anyone builds UI
+4. Run `/spike` on the riskiest assumption in `docs/PLAN.md` before building around it.
+5. Delete the agent files, docs and folders you won't use (`EVAL.md` and `PARALLEL_AGENTS.md` are optional).
+6. Make the first commit, push, lock the interfaces, and start building.
 
 ## What each piece does
 
@@ -77,6 +82,16 @@ Everything here is plain files, so copy the whole `hackathon-kit/` folder in one
 | `/sync` | At each sync point: runs tests, compares git with the plan, lists blockers and fallbacks, says what to cut |
 | `/commit-small` | Splits your work into small, logical commits, because judges read the history |
 | `/prize-check` | Runs `prize-checker` |
+| `docs/PLAN.md` | The technical plan Claude writes after research: rules check, core bet, model or service per capability with fallbacks, risks with spikes, build plan |
+| `docs/EVAL.md` | The test set, metrics with targets, a model-judge rubric, and a table of rounds and root causes |
+| `docs/DESIGN.md` | The design language as a prompt: tokens, components, states, copy rules, rules for coding agents |
+| `docs/PARALLEL_AGENTS.md` | The contract for several Claude agents working at once in worktrees: ownership, frozen files, spend caps, verification, report format |
+| `ui-reviewer` | Read-only: screenshots every demo screen at phone and desktop sizes and checks them against `docs/DESIGN.md` |
+| `/research-plan` | Checks the rules, researches the PRD's open questions, measures, writes `docs/PLAN.md`, then stops for approval |
+| `/spike` | A time-boxed test of one risky assumption in `spikes/`, with numbers recorded |
+| `/eval-round` | Runs the evaluation, compares with the last round, and records root causes |
+| `/log` | Adds a dated entry to `docs/PROGRESS.md` with measured facts only |
+| `/plain-english` | Rewrites user-facing text (screens, docs, model wording) in plain English |
 
 The builder agents use `model: sonnet` for speed. Change the `model:` line in any agent file if you want a different model.
 

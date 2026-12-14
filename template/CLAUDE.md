@@ -3,6 +3,7 @@
 ## What this is
 <One sentence.> Full spec: `docs/PRD.md` (the source of truth). Team split and timeline: `docs/TEAM_PLAN.md`.
 Prize requirements we must meet: `docs/PRIZES.md`. Read the relevant PRD section before touching a module.
+Technical plan: `docs/PLAN.md`. Design language: `docs/DESIGN.md` (read it before any UI work). How we measure quality: `docs/EVAL.md`. What happened so far: `docs/PROGRESS.md`, newest first.
 
 ## Stack
 <!-- Delete the folders you don't use. -->
@@ -43,3 +44,6 @@ Prize requirements we must meet: `docs/PRIZES.md`. Read the relevant PRD section
 - Nothing is "done" until its tests pass. `main` stays green.
 - Build against mocks that match the locked interfaces. Remove every mock before the final deploy, and say in the README what is real and what is simulated.
 - Blocked for more than 30 minutes? Say so in the team chat and take the fallback written in `docs/TEAM_PLAN.md`.
+- For anything visual, screenshots at 390 × 844 and 1280 × 800 are the proof, not the code.
+- If the project calls AI models: keep model ids in one config file, each with a fallback; validate every model output against a typed schema, then repair it or use a fallback, so the screen is never blank; never run code a model wrote; log the cost of every paid call.
+- After each work session, run `/log`.

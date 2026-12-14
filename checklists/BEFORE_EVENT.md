@@ -11,7 +11,8 @@ Learning the tools beforehand is allowed. Writing project code is not, on the Fr
 - [ ] git installed; GitHub CLI signed in (`gh auth login`)
 - [ ] Node 20+, Python 3.11+, and Foundry if you'll write contracts (`forge --version`)
 - [ ] Kit copied over; `./new-project.sh /tmp/kit-test` works, then delete `/tmp/kit-test`
-- [ ] In Claude Code, open the test project and check that `/sync`, `/commit-small` and `/prize-check` appear, and that the agents are listed
+- [ ] In Claude Code, open the test project and check that `/sync`, `/commit-small`, `/prize-check`, `/research-plan`, `/spike`, `/eval-round`, `/log` and `/plain-english` appear, and that the agents are listed
+- [ ] If the project will call AI models or record a demo video: Playwright and ffmpeg installed (`npx playwright --version`, `ffmpeg -version`)
 
 ## Wallets and testnet funds
 - [ ] Separate **test-only** wallets for deployer, agent and signer. Never use a wallet that holds real funds.

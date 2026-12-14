@@ -21,6 +21,9 @@ Aim to submit **1 hour before the deadline**.
 - [ ] Video uses your own voice: no speed-up, no phone recording, no AI voiceover, no music-plus-captions instead of talking
 - [ ] The video shows each prize requirement, including the failure path if a track asks for one
 
+## Video, deck and finale
+- [ ] Go through `checklists/DEMO_AND_FINALE.md`: one facts file for every number, the video script, the deck on the organiser's template, and the in-person finale if there is one.
+
 ## AI attribution (ETHGlobal rule)
 - [ ] README "How AI was used" section filled in: tools, which files/code AI helped with, what humans decided
 - [ ] Spec files, prompts and plans are committed (`CLAUDE.md`, `.claude/`, `docs/`). Don't delete them before submitting.

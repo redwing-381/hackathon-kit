@@ -9,7 +9,7 @@ A shared knowledge base and Claude Code starter kit for ETHGlobal hackathons, bu
 2. `research/decisions-and-methods.md`: decisions made, corrections, and **how to collect data from ETHGlobal safely**.
 3. `research/hedera-world-2026-analysis.md`: the main 2026 study (patterns, Hedera and World winners, sponsor intent, opportunity areas).
 4. `research/data/winners-2026.md`: one entry per winner (repo links, features used, team size, friction).
-5. The rest of `research/` as needed. `research/mumbai-2026/` is where Mumbai results go.
+5. The rest of `research/` as needed. `research/mumbai-2026/` is where Mumbai results go. For non-ETHGlobal, AI-product hackathons, start with `research/living-textbook-process.md`.
 
 ## Rules
 - **Research is dated.** Each file says when its data was collected. Prize pages and SDKs change, so say how old a fact is, and re-check anything time-sensitive before relying on it.

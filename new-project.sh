@@ -21,4 +21,4 @@ cd "$target"
 git init -q
 
 echo "Created $(pwd) from the hackathon kit."
-echo "Next: open Claude Code here and fill in CLAUDE.md, docs/PRD.md, docs/TEAM_PLAN.md and docs/PRIZES.md."
+echo "Next: open Claude Code here and fill in CLAUDE.md, docs/PRD.md, docs/TEAM_PLAN.md and docs/PRIZES.md, then run /research-plan."

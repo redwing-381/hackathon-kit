@@ -49,3 +49,23 @@ What we use, why it's central rather than decoration, and which qualification re
 - **MVP** (must work in the demo):
 - **Stretch** (in priority order):
 - **Out of scope:**
+
+## 12. Quality and speed targets (measured, not assumed)
+Delete this section if there's nothing to measure. Otherwise, turn every "it should be good and fast" into a number that `docs/EVAL.md` can check.
+
+| ID | What | Target | Hard limit |
+|---|---|---|---|
+| Q-1 | <e.g. key facts correct on the test set> | | |
+| L-1 | <e.g. first visible progress after the user acts> | | |
+| L-2 | <e.g. full result ready> | | |
+
+## 13. Success criteria
+<How you'll know it works: specific runs on inputs never seen during development, and "three live runs in a row without failure".>
+
+## 14. Open questions for Claude to research
+<!-- Say what to build and how good it must be. Leave how to build it as questions, so Claude researches current docs and measures before choosing. -->
+1. Which current models, services or SDKs best meet the targets in section 12, and what does each cost?
+2. What are the riskiest assumptions, and how can we test each one on day 0?
+3. <Your hardest technical question.>
+
+**What I want first:** run `/research-plan`. Research these questions in current official docs, write `docs/PLAN.md` (approach, the trade-offs you weighed, risks with fallbacks, build plan), and wait for my go-ahead before writing application code.
